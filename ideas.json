@@ -3822,5 +3822,515 @@
     "reflect": "Bạn đang cho không thời gian của mình cho điều gì?",
     "category": "Ý nghĩa & Cách sống",
     "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2200,
+    "title": "Mọi thứ chảy trôi, không gì đứng yên",
+    "source": "Heraclitus · Mọi thứ chảy",
+    "explanation": "Heraclitus nói ta không thể bước hai lần vào cùng một dòng sông. Mọi thứ đều biến đổi. Chấp nhận dòng chảy giúp bớt bám víu và kịp thích nghi.",
+    "apply": "Chọn một thói quen hoặc mối quan hệ đang thay đổi, viết ra điều gì đã khác so với năm trước và điều bạn cần điều chỉnh.",
+    "reflect": "Bạn đang cố giữ điều gì dù nó đã không còn như xưa?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2201,
+    "title": "Hang động của ảo tưởng",
+    "source": "Plato · Ẩn dụ hang động",
+    "explanation": "Trong ẩn dụ của Plato, tù nhân chỉ thấy bóng trên tường và tưởng đó là thực tại. Giáo dục và suy nghĩ độc lập là cách bước ra khỏi hang, dù ánh sáng lúc đầu làm chói mắt.",
+    "apply": "Với một niềm tin bạn giữ lâu, tìm hai nguồn phản biện đáng tin và ghi lại điểm nào làm bạn phải xem xét lại.",
+    "reflect": "Bóng nào trên tường bạn đang coi là sự thật tuyệt đối?",
+    "category": "Tư duy & Quyết định",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2202,
+    "title": "Biết mình chưa biết là bước đầu của trí tuệ",
+    "source": "Socrates · Apology (Plato)",
+    "explanation": "Socrates được coi là người khôn nhất vì ông thừa nhận mình không biết nhiều thứ. Sự khiêm tốn trí tuệ mở cửa để học thật sự, thay vì bảo vệ cái tôi.",
+    "apply": "Trong cuộc họp hoặc tranh luận tuần này, nói to một câu: \"Mình chưa chắc, bạn giải thích thêm được không?\" và lắng nghe hết.",
+    "reflect": "Chủ đề nào bạn hay giả vờ hiểu để tránh lộ ra sự thiếu hiểu biết?",
+    "category": "Tư duy & Quyết định",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2203,
+    "title": "Trung đạo: không thái quá cũng không bất cập",
+    "source": "Aristotle · Đạo đức học Nicomachus · Trung dung",
+    "explanation": "Aristotle cho rằng đức tính nằm ở điểm giữa: can đảm nằm giữa hèn nhát và liều lĩnh, hào phóng nằm giữa keo kiệt và phung phí. Cực đoan thường dẫn đến lệch lạc.",
+    "apply": "Chọn một tính cách bạn đang nghiêng (quá nghiêm khắc hoặc quá dễ dãi), viết biểu hiện thiếu – thừa – vừa phải trong hoàn cảnh hiện tại của bạn.",
+    "reflect": "Bạn đang nghiêng về phía nào và cái giá của sự nghiêng đó là gì?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2204,
+    "title": "Làm điều phải vì chính điều phải",
+    "source": "Khổng Tử · Luận Ngữ",
+    "explanation": "Khổng Tử nhấn mạnh làm điều đúng vì bản thân nó đúng, không phải vì được khen hay sợ bị phạt. Nhân cách được rèn qua hành động lặp lại, không chỉ qua lời nói.",
+    "apply": "Hôm nay làm một việc tốt nhỏ mà không kể với ai và không chờ đáp lại.",
+    "reflect": "Bạn còn làm điều đúng khi không ai nhìn không?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2205,
+    "title": "Biết đủ thì không nhục, biết dừng thì không nguy",
+    "source": "Lão Tử · Đạo Đức Kinh",
+    "explanation": "Lão Tử cảnh báo rằng ham muốn không đáy khiến con người mất đi những gì đang có và rơi vào nguy hiểm. Biết điểm dừng là trí tuệ sống còn.",
+    "apply": "Trước khi mua hoặc nhận thêm việc, hỏi: \"Mình đã đủ chưa?\" và viết ba điều hiện có đang nuôi sống bạn.",
+    "reflect": "Bạn đang đuổi theo điều gì dù đã có đủ để sống ổn?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2206,
+    "title": "Khổ đau có nguyên nhân và có lối ra",
+    "source": "Phật giáo · Tứ Diệu Đế",
+    "explanation": "Bốn chân lý: khổ tồn tại, khổ có nguyên nhân (thường là tham ái và chấp thủ), khổ có thể chấm dứt, và có con đường dẫn đến sự chấm dứt đó. Đây là khung nhìn thực tế chứ không bi quan.",
+    "apply": "Viết một nỗi khổ hiện tại, chỉ ra nguyên nhân gần nhất bạn kiểm soát được, rồi chọn một hành động nhỏ giảm bớt nguyên nhân đó.",
+    "reflect": "Bạn đang bám víu điều gì khiến khổ thêm dài?",
+    "category": "Cảm xúc, Sức khỏe & Phục hồi",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2207,
+    "title": "Chấp nhận rồi hành động đúng",
+    "source": "Khắc kỷ · Epictetus · Cẩm nang",
+    "explanation": "Epictetus phân biệt rõ điều thuộc về ta (phán đoán, lựa chọn, hành động) và điều không thuộc về ta. Bình an đến từ việc tập trung vào phần mình kiểm soát được.",
+    "apply": "Viết một việc đang lo, gạch hai cột: \"Thuộc về mình\" và \"Không thuộc về mình\". Chỉ làm việc ở cột đầu trong 24 giờ tới.",
+    "reflect": "Bạn đang tiêu tốn năng lượng cho cột nào nhiều hơn?",
+    "category": "Cảm xúc, Sức khỏe & Phục hồi",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2208,
+    "title": "Yêu lấy cả những gì đã xảy ra",
+    "source": "Friedrich Nietzsche · Amor fati",
+    "explanation": "Amor fati không phải cam chịu bất công, mà là thái độ ôm lấy toàn bộ cuộc đời mình – kể cả phần không chọn được – để không phí thời gian ước \"giá như\".",
+    "apply": "Chọn một sự kiện không thể đổi, viết nó đã mở ra cho bạn kỹ năng, mối quan hệ hoặc hiểu biết gì (dù nhỏ).",
+    "reflect": "Bạn còn đang cãi với quá khứ ở chỗ nào?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2209,
+    "title": "Thử thách tạo nên sức mạnh",
+    "source": "Friedrich Nietzsche · Điều không giết được ta",
+    "explanation": "Nietzsche nhấn mạnh rằng trở ngại, khi được vượt qua đúng cách, có thể làm con người mạnh mẽ và sâu sắc hơn. Không phải mọi đau khổ đều có ích, nhưng một số có thể được chuyển hóa.",
+    "apply": "Nhìn lại một lần thất bại cũ, ghi ba điều bạn làm tốt hơn nhờ trải nghiệm đó.",
+    "reflect": "Khó khăn nào đang dạy bạn điều bạn chưa chịu học?",
+    "category": "Cảm xúc, Sức khỏe & Phục hồi",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2210,
+    "title": "Sống như thể đang quan sát chính mình",
+    "source": "Michel de Montaigne · Essais",
+    "explanation": "Montaigne khuyên quan sát bản thân với sự tò mò và trung thực. Viết và suy ngẫm giúp ta thấy rõ thói quen, thành kiến và sự thay đổi của mình.",
+    "apply": "Mỗi tối viết 5–7 dòng chân thực về một việc xảy ra trong ngày và cảm xúc thật của bạn, không tô hồng.",
+    "reflect": "Bạn có dám nhìn thẳng vào phần kém duyên của mình không?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2211,
+    "title": "Chống mong manh bằng dư thừa có chủ đích",
+    "source": "Nassim Nicholas Taleb · Antifragile",
+    "explanation": "Hệ thống mong manh vỡ khi bị sốc. Hệ thống chống mong manh thì tốt lên nhờ biến động. Dự phòng, đa dạng và thử nghiệm nhỏ giúp ta không chỉ chịu đựng mà còn hưởng lợi từ hỗn loạn.",
+    "apply": "Với một kế hoạch quan trọng, thêm một phương án dự phòng và một thử nghiệm nhỏ có thể thất bại mà không sao.",
+    "reflect": "Bạn đang tối ưu đến mức không còn chỗ cho sai sót ở đâu?",
+    "category": "Tư duy & Quyết định",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2212,
+    "title": "Đừng nhầm nhiễu với tín hiệu",
+    "source": "Nassim Nicholas Taleb · Fooled by Randomness",
+    "explanation": "Nhiều kết quả may rủi được gán cho kỹ năng hoặc chiến lược. Phân biệt được nhiễu và tín hiệu giúp ta không tự hào quá sớm cũng không tuyệt vọng quá sớm.",
+    "apply": "Khi một quyết định cho kết quả tốt hoặc xấu, hỏi: phần nào do may rủi, phần nào do cách làm có thể lặp lại?",
+    "reflect": "Bạn đang gán thành công cho kỹ năng ở chỗ nào có thể chỉ là may?",
+    "category": "Tư duy & Quyết định",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2213,
+    "title": "Não bộ thích câu chuyện trọn vẹn hơn sự thật phức tạp",
+    "source": "Daniel Kahneman · Thinking, Fast and Slow · WYSIATI",
+    "explanation": "Kahneman chỉ ra rằng ta dễ dựng câu chuyện mạch lạc từ những gì đang thấy và bỏ qua những gì chưa biết. Đây là nguồn gốc của nhiều quyết định tự tin sai.",
+    "apply": "Trước khi kết luận, viết một dòng: \"Thông tin mình chưa có là…\" và chủ động tìm ít nhất một mảnh còn thiếu.",
+    "reflect": "Câu chuyện nào bạn đang kể cho mình nghe mà thiếu dữ liệu quan trọng?",
+    "category": "Tư duy & Quyết định",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2214,
+    "title": "Hệ thống 1 nhanh, Hệ thống 2 chậm",
+    "source": "Daniel Kahneman · Thinking, Fast and Slow",
+    "explanation": "Hệ thống 1 chạy tự động, nhanh, dễ bị thành kiến. Hệ thống 2 tốn sức, chậm hơn nhưng có thể kiểm tra. Biết khi nào cần bật Hệ thống 2 là kỹ năng sống còn.",
+    "apply": "Với quyết định quan trọng (tiền, quan hệ, nghề nghiệp), buộc mình viết lý do và bằng chứng trước khi chốt.",
+    "reflect": "Lần gần nhất bạn quyết định theo cảm giác rồi hối là chuyện gì?",
+    "category": "Tư duy & Quyết định",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2215,
+    "title": "Mục đích lớn hơn nỗi đau",
+    "source": "Viktor Frankl · Man's Search for Meaning",
+    "explanation": "Frankl, từ trải nghiệm trại tập trung, khẳng định người có \"lý do để sống\" có thể chịu đựng hầu hết mọi \"cách sống\". Ý nghĩa không xóa đau nhưng cho sức chịu đựng.",
+    "apply": "Viết một câu \"vì sao\" cho giai đoạn khó hiện tại và đặt nó nơi dễ thấy mỗi sáng.",
+    "reflect": "\"Vì sao\" của bạn đủ rõ để kéo bạn qua ngày mệt không?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2216,
+    "title": "Hạnh phúc là sản phẩm phụ, không phải mục tiêu trực tiếp",
+    "source": "Viktor Frankl · Man's Search for Meaning",
+    "explanation": "Frankl cho rằng càng đuổi theo hạnh phúc thì càng khó bắt. Nó thường xuất hiện khi ta dấn thân vào việc có ý nghĩa ngoài bản thân.",
+    "apply": "Thay câu \"làm sao để vui hơn\" bằng \"hôm nay mình có thể đóng góp gì hữu ích\" và làm một việc cụ thể.",
+    "reflect": "Lần nào bạn thấy vui khi đang quên mình đi?",
+    "category": "Ý nghĩa & Cách sống",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2217,
+    "title": "Quan hệ chất lượng quyết định đời sống dài hạn",
+    "source": "Nghiên cứu Phát triển Người trưởng thành Harvard · Robert Waldinger",
+    "explanation": "Nghiên cứu theo dõi nhiều thập niên cho thấy chất lượng quan hệ gắn chặt với hạnh phúc và sức khỏe tuổi già hơn tiền bạc hay danh tiếng. Đây là mối liên hệ mạnh, không phải đảm bảo tuyệt đối.",
+    "apply": "Chọn một người quan trọng và đặt nhịp tiếp xúc đều đặn (gọi mỗi tuần hoặc gặp mỗi tháng).",
+    "reflect": "Mối quan hệ nào đang bị bỏ quên dù bạn biết nó quan trọng?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2218,
+    "title": "Lời mời kết nối nhỏ rất quan trọng",
+    "source": "John Gottman · Bids for connection",
+    "explanation": "Gottman nhận thấy cách người ta đáp lại những lời mời nhỏ (\"Nhìn này!\", \"Hôm nay mệt quá\") dự báo độ bền của quan hệ. Phớt lờ liên tục làm quan hệ lạnh dần.",
+    "apply": "Hôm nay khi người thân gọi bạn chú ý điều gì, dừng việc lại, quay sang và đáp một câu thật sự.",
+    "reflect": "Lời mời nào bạn vừa lướt qua mà đáng được đáp lại?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2219,
+    "title": "Bốn kỵ sĩ hủy hoại quan hệ",
+    "source": "John Gottman",
+    "explanation": "Chỉ trích con người, khinh miệt, phòng thủ và đóng băng là bốn kiểu giao tiếp Gottman coi là đặc biệt nguy hại. Khinh miệt là dấu hiệu nặng nhất.",
+    "apply": "Khi cãi, nhận ra mình đang dùng kiểu nào. Thay chỉ trích bằng nêu nhu cầu cụ thể; nếu quá nóng thì xin nghỉ 20 phút.",
+    "reflect": "Kiểu nào trong bốn kiểu bạn hay rơi vào nhất?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2220,
+    "title": "Giao tiếp bất bạo động: quan sát – cảm xúc – nhu cầu – đề nghị",
+    "source": "Marshall Rosenberg · Nonviolent Communication",
+    "explanation": "Rosenberg đề xuất bốn bước giúp nói điều khó mà không buộc tội: mô tả sự việc, nói cảm xúc, nêu nhu cầu, đưa đề nghị rõ ràng.",
+    "apply": "Viết trước một câu theo công thức trước cuộc nói chuyện khó: \"Khi thấy…, mình cảm thấy…, vì mình cần…, bạn có thể…?\"",
+    "reflect": "Đề nghị của bạn đang là lời mời hợp tác hay đang là đòi hỏi trá hình?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2221,
+    "title": "An toàn tâm lý giúp nhóm học nhanh",
+    "source": "Amy Edmondson · Psychological safety",
+    "explanation": "Nhóm nơi mọi người dám hỏi, nhận lỗi và nêu ý kiến khác mà không sợ bị chế giễu sẽ phát hiện sai sót sớm và cải tiến nhanh hơn.",
+    "apply": "Trong buổi họp tới, chủ động nói \"Mình có thể sai, mọi người thấy chỗ nào chưa ổn?\" và cảm ơn người lên tiếng.",
+    "reflect": "Trong nhóm của bạn, người ta sợ nói điều gì nhất?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2222,
+    "title": "Tách người ra khỏi vấn đề",
+    "source": "Roger Fisher & William Ury · Getting to Yes",
+    "explanation": "Cứng với vấn đề nhưng mềm với người giúp đôi bên cùng nhìn về một phía thay vì tấn công lẫn nhau. Con người và vấn đề cần được xử lý riêng.",
+    "apply": "Khi thương lượng, ghi vấn đề lên giấy và nói \"chúng ta\" cùng giải quyết, tránh quy kết cá nhân.",
+    "reflect": "Bạn đang đấu với người hay đang giải việc?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2223,
+    "title": "Lợi ích nằm phía sau lập trường",
+    "source": "Roger Fisher & William Ury · Getting to Yes",
+    "explanation": "Lập trường là điều người ta đòi, lợi ích là lý do họ đòi. Hai lập trường đối nghịch vẫn có thể có lợi ích dung hòa được nếu hỏi đúng.",
+    "apply": "Hỏi \"Điều này quan trọng với bạn vì sao?\" và cũng nói rõ lý do của mình trước khi đề xuất giải pháp.",
+    "reflect": "Đằng sau yêu cầu của đối phương là nỗi lo hoặc nhu cầu gì?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2224,
+    "title": "Có phương án dự phòng khi thương lượng",
+    "source": "Fisher & Ury · BATNA",
+    "explanation": "BATNA là phương án tốt nhất nếu không đạt được thỏa thuận. Biết rõ BATNA giúp bạn không nhận điều tệ chỉ vì sợ không có gì.",
+    "apply": "Trước cuộc bàn bạc quan trọng, viết rõ phương án của bạn nếu không thành và cải thiện nó nếu được.",
+    "reflect": "Nếu họ từ chối, bạn còn đường nào đáng đi?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2225,
+    "title": "Người ta nhớ cảm giác bạn để lại hơn lời nói",
+    "source": "Giao tiếp hằng ngày · Nguyên tắc quan hệ",
+    "explanation": "Nội dung cụ thể có thể bị quên, nhưng cảm giác được tôn trọng hay bị coi nhẹ thường ở lại rất lâu và ảnh hưởng đến lần gặp sau.",
+    "apply": "Sau một cuộc trò chuyện quan trọng, hỏi mình: người kia ra về với cảm giác gì? Nếu cần thì bổ sung một lời làm rõ hoặc xin lỗi.",
+    "reflect": "Người ta rời cuộc nói chuyện với bạn thường thấy nhẹ hơn hay nặng hơn?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2226,
+    "title": "Đừng nói khi đang đói, giận, cô đơn hoặc mệt",
+    "source": "HALT · Chăm sóc bản thân trong giao tiếp",
+    "explanation": "Bốn trạng thái Hungry, Angry, Lonely, Tired làm lời nói dễ gắt và quyết định dễ lệch. Nhận ra trạng thái giúp ta chọn đúng lúc để nói chuyện khó.",
+    "apply": "Trước cuộc nói chuyện quan trọng, tự kiểm bốn điều. Nếu đang ở một trong bốn trạng thái, hẹn giờ khác rõ ràng.",
+    "reflect": "Cuộc cãi gần nhất xảy ra khi bạn đang ở trạng thái nào?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2227,
+    "title": "Sửa chữa sau va chạm quan trọng hơn việc không bao giờ cãi",
+    "source": "John Gottman · Repair attempts",
+    "explanation": "Quan hệ tốt không phải là không có xung đột mà là biết nối lại sau xung đột. Một câu đùa nhẹ, một lời \"mình nói lại nhé\" có thể hạ nhiệt rất nhanh.",
+    "apply": "Sau một lần căng thẳng, chủ động nói một câu làm hòa trong vòng 24 giờ.",
+    "reflect": "Câu nào giữa bạn và người thân có thể làm dịu cuộc cãi?",
+    "category": "Quan hệ & Giao tiếp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2228,
+    "title": "Học từ lỗi bằng cách giữ lại bài học, không giữ lại nỗi xấu hổ",
+    "source": "Carol Dweck · Growth Mindset (bổ sung thực hành)",
+    "explanation": "Tư duy phát triển không chỉ là tin rằng năng lực có thể tiến bộ, mà còn là cách xử lý lỗi: xem lỗi là thông tin, không phải bản án về bản thân.",
+    "apply": "Sau mỗi lần sai, viết hai dòng: \"Lỗi gì đã xảy ra\" và \"Lần sau mình sẽ thử cách nào khác\".",
+    "reflect": "Bạn đang giữ nỗi xấu hổ lâu hơn bài học ở chỗ nào?",
+    "category": "Học tập & Nghề nghiệp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2229,
+    "title": "Khó khăn vừa đủ giúp nhớ sâu hơn",
+    "source": "Robert Bjork · Desirable difficulties",
+    "explanation": "Một số khó khăn có chủ đích (tự gợi nhớ, giãn cách, xen kẽ) làm quá trình học chậm hơn lúc đầu nhưng giúp nhớ lâu và chuyển giao tốt hơn. Không phải khó nào cũng có ích.",
+    "apply": "Trước khi xem đáp án, buộc mình trả lời hoặc đoán trước dù chưa chắc.",
+    "reflect": "Bạn đang chọn cách học dễ chịu hay cách học giúp nhớ lâu?",
+    "category": "Học tập & Nghề nghiệp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2230,
+    "title": "Ngủ cũng là một phần của việc học",
+    "source": "Nghiên cứu giấc ngủ và củng cố trí nhớ",
+    "explanation": "Giấc ngủ đóng vai trò quan trọng trong việc củng cố những gì đã học. Thức trắng để nhồi kiến thức thường phản tác dụng về dài hạn.",
+    "apply": "Trước kỳ kiểm tra hoặc buổi thuyết trình quan trọng, ưu tiên ôn sớm và giữ giấc ngủ đêm trước thay vì thức khuya.",
+    "reflect": "Bạn đang đổi giấc ngủ lấy bao nhiêu trang chữ, và có đáng không?",
+    "category": "Học tập & Nghề nghiệp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2231,
+    "title": "Viết để làm rõ suy nghĩ",
+    "source": "William Zinsser · Writing to Learn",
+    "explanation": "Zinsser cho rằng viết không chỉ là ghi lại ý đã có sẵn mà là công cụ để nghĩ. Câu rối thường là dấu hiệu ý còn rối.",
+    "apply": "Viết khoảng 200 chữ giải thích một ý bạn đang phân vân, rồi cắt mọi chữ thừa và đọc to.",
+    "reflect": "Ý nào bạn tưởng đã rõ mà khi viết ra lại thấy bí?",
+    "category": "Học tập & Nghề nghiệp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2232,
+    "title": "Thành người giỏi đến mức không thể bị ngó lơ",
+    "source": "Cal Newport · So Good They Can't Ignore You",
+    "explanation": "Newport lập luận rằng đam mê thường lớn lên khi tay nghề tốt dần, chứ không phải tìm thấy trước rồi mới giỏi. Xây kỹ năng quý và hiếm trước, quyền tự chủ sẽ đến sau.",
+    "apply": "Chọn một kỹ năng người khác cần, đặt mục tiêu luyện tập đo được trong ba tháng và theo dõi tiến bộ.",
+    "reflect": "Bạn đang chờ tìm thấy đam mê hay đang vun đắp nó bằng kỹ năng?",
+    "category": "Học tập & Nghề nghiệp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2233,
+    "title": "Thử rộng trước khi chuyên sâu",
+    "source": "David Epstein · Range",
+    "explanation": "Epstein đưa nhiều ví dụ về người đi vòng, thử nhiều lĩnh vực rồi mới chuyên sâu và vẫn rất thành công, đặc biệt ở môi trường biến động cao.",
+    "apply": "Dành một dự án nhỏ để thử một vai trò hoặc kỹ năng mới, ghi lại điều hợp và không hợp với mình.",
+    "reflect": "Kinh nghiệm \"lạc đề\" nào đang giúp bạn ở vị trí hiện tại?",
+    "category": "Học tập & Nghề nghiệp",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2234,
+    "title": "Công nghệ nên phục vụ giá trị, không phải ngược lại",
+    "source": "Cal Newport · Digital Minimalism",
+    "explanation": "Newport khuyên chỉ giữ những công cụ phục vụ rõ ràng điều mình coi trọng, và dùng chúng theo cách mình định chứ không theo cách ứng dụng muốn giữ chân.",
+    "apply": "Với mỗi ứng dụng quan trọng, viết nó đang phục vụ giá trị nào. Không viết được thì thử gỡ hoặc ẩn trong 30 ngày.",
+    "reflect": "Ứng dụng nào đang ở lại chỉ vì thói quen chứ không còn phục vụ bạn?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2235,
+    "title": "Cuộn vô tận không có điểm dừng tự nhiên",
+    "source": "Center for Humane Technology · Thiết kế thuyết phục",
+    "explanation": "Thiết kế cuộn vô tận và tự phát video bỏ mất các điểm dừng tự nhiên của sách hay chương trình truyền hình. Người dùng phải tự tạo điểm dừng cho mình.",
+    "apply": "Tắt tự phát, đặt hẹn giờ trước khi mở mạng xã hội; khi chuông kêu thì đứng dậy khỏi chỗ ngồi.",
+    "reflect": "Bạn thường dừng lướt vì lý do gì, hay chỉ vì hết pin?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2236,
+    "title": "Thuật toán tối ưu sự giữ chân, không phải sự thật",
+    "source": "Hiểu biết truyền thông số",
+    "explanation": "Bảng tin thường được xếp theo khả năng bạn tương tác, không theo độ chính xác hay tầm quan trọng. Nếu không chủ động chọn nguồn, bạn sẽ bị chọn.",
+    "apply": "Chủ động theo dõi vài nguồn bạn tin cậy và dùng chức năng \"không quan tâm\" với nội dung câu kéo cảm xúc.",
+    "reflect": "Bảng tin đang dạy bạn tin rằng thế giới ra sao?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2237,
+    "title": "Đọc ngang để kiểm chứng thông tin",
+    "source": "Sam Wineburg & Sarah McGrew · Lateral reading",
+    "explanation": "Người kiểm chứng giỏi thường rời trang lạ sớm, mở các thẻ khác để xem nguồn bên ngoài nói gì về tổ chức và tác giả, thay vì chỉ đọc kỹ chính trang đó.",
+    "apply": "Gặp trang hoặc bài viết lạ, mở ít nhất hai thẻ mới tra tên tổ chức và tác giả trước khi tin và chia sẻ.",
+    "reflect": "Bạn đang đánh giá một trang chủ yếu qua lời nó tự giới thiệu chứ?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2238,
+    "title": "Cảm xúc mạnh là lúc cần chậm lại",
+    "source": "Hiểu biết truyền thông",
+    "explanation": "Tin tức gây phẫn nộ hoặc sợ hãi rất dễ được chia sẻ trước khi được kiểm tra. Cảm xúc mạnh là tín hiệu để tạm dừng, không phải để hành động ngay.",
+    "apply": "Đặt quy tắc: tin làm tim đập nhanh thì đợi ít nhất vài phút và tìm nguồn thứ hai trước khi phản ứng.",
+    "reflect": "Tin gần nhất khiến bạn giận đã được xác nhận từ nguồn đáng tin chưa?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2239,
+    "title": "Học với AI, đừng để AI học hộ",
+    "source": "Kỹ năng dùng AI có trách nhiệm",
+    "explanation": "Nhờ AI làm hết thì có sản phẩm nhưng kỹ năng của bạn không tăng. Cách tốt hơn là tự làm trước, rồi dùng AI để góp ý, phản biện và tạo bài luyện.",
+    "apply": "Tự soạn bản nháp trước, sau đó nhờ AI chỉ ra điểm yếu và đặt câu hỏi phản biện; viết lại bằng lời của mình.",
+    "reflect": "Nếu tắt AI, bạn còn làm được việc đó ở mức nào?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2240,
+    "title": "Đừng đưa thông tin nhạy cảm vào ô chat",
+    "source": "Quyền riêng tư và an toàn dữ liệu",
+    "explanation": "Dữ liệu nhập vào các dịch vụ trực tuyến có thể được lưu trữ và xử lý. Thông tin cá nhân, của học sinh, khách hàng hoặc mật khẩu cần được bảo vệ.",
+    "apply": "Trước khi dán nội dung, xóa tên, số điện thoại, mã định danh và đọc lại chính sách quyền riêng tư nếu cần.",
+    "reflect": "Bạn đã từng dán điều gì không phải của riêng mình vào công cụ AI chưa?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2241,
+    "title": "Sao lưu theo quy tắc 3-2-1",
+    "source": "CISA · Quy tắc sao lưu 3-2-1",
+    "explanation": "Giữ ít nhất 3 bản sao, trên 2 loại phương tiện khác nhau, và 1 bản ở nơi khác (offsite). Khi máy hỏng hoặc bị mã hóa tống tiền, bạn vẫn còn đường lấy lại dữ liệu.",
+    "apply": "Chép các file quan trọng (giáo án, ảnh, tài liệu) ra ổ ngoài và đám mây, rồi thử khôi phục một tệp để chắc chắn.",
+    "reflect": "Nếu máy tính hỏng tối nay, bạn sẽ mất gì không thể thay thế?",
+    "category": "Công nghệ & Thông tin",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2242,
+    "title": "Trả cho mình trước",
+    "source": "George Clason · Người giàu nhất thành Babylon",
+    "explanation": "Nguyên tắc cổ xưa: giữ lại một phần thu nhập (thường được gợi ý khoảng một phần mười) ngay khi nhận tiền, trước khi chi tiêu. Để cuối tháng mới dành thì thường chẳng còn.",
+    "apply": "Ngày nhận lương hoặc thu nhập, chuyển ngay một tỷ lệ vừa sức sang tài khoản riêng không dùng để chi tiêu hàng ngày.",
+    "reflect": "Tỷ lệ nào bạn giữ được đều đặn mà không phải vay lại?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2243,
+    "title": "Tiền là đời sống đã được quy đổi",
+    "source": "Vicki Robin & Joe Dominguez · Your Money or Your Life",
+    "explanation": "Mỗi món đồ được trả bằng số giờ bạn đã làm việc để kiếm được số tiền đó. Quy ra giờ giúp thấy rõ giá thật của quyết định mua sắm.",
+    "apply": "Tính thu nhập thực sau thuế của một giờ làm việc, rồi quy món bạn muốn mua ra số giờ tương ứng.",
+    "reflect": "Món đó có đáng chừng ấy giờ đời sống của bạn không?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2244,
+    "title": "Đợi trước khi mua những thứ không cần gấp",
+    "source": "Quy tắc chờ 30 ngày · Tài chính hành vi",
+    "explanation": "Ham muốn mua sắm thường nguội đi sau một thời gian. Khoảng chờ giúp tách điều thật sự cần khỏi cơn hứng nhất thời.",
+    "apply": "Ghi món không cần gấp vào danh sách chờ, hẹn 30 ngày sau xem lại còn muốn mua không.",
+    "reflect": "Món nào tuần trước bạn rất muốn mà giờ đã quên?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2245,
+    "title": "Lối sống đừng phình theo thu nhập",
+    "source": "Lạm phát lối sống · Tài chính cá nhân",
+    "explanation": "Khi thu nhập tăng mà chi tiêu tăng theo tỷ lệ tương ứng thì khoảng dư vẫn gần như không đổi. Giữ lại một phần của khoản tăng mới tạo ra tự do tài chính.",
+    "apply": "Mỗi lần được tăng thu nhập, tự động dành một phần cố định của khoản tăng vào tiết kiệm hoặc đầu tư trước khi nâng cấp chi tiêu.",
+    "reflect": "Lần tăng thu nhập trước đã đi đâu?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2246,
+    "title": "Phí nhỏ cộng dồn thành thiệt hại lớn",
+    "source": "John Bogle · Chi phí trong đầu tư",
+    "explanation": "Phí quản lý và chi phí giao dịch tính theo năm cũng cộng dồn theo kiểu lãi kép, nhưng theo chiều ngược lại. Biết rõ mình đang trả bao nhiêu là bước bảo vệ tài sản.",
+    "apply": "Trước khi đưa tiền vào một sản phẩm tài chính, tìm tổng phí hàng năm và yêu cầu được giải thích rõ bằng văn bản.",
+    "reflect": "Bạn biết khoản đầu tư của mình đang tốn bao nhiêu phí mỗi năm không?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2247,
+    "title": "Đừng bỏ trứng vào một giỏ",
+    "source": "Nguyên tắc đa dạng hóa",
+    "explanation": "Dồn quá nhiều vào một nơi duy nhất khiến một biến cố có thể cuốn sạch. Phân tán giảm rủi ro tập trung nhưng không xóa được rủi ro.",
+    "apply": "Liệt kê các khoản tiền đang nằm ở đâu và xem phần nào đang chiếm tỷ trọng quá lớn so với toàn bộ.",
+    "reflect": "Nếu nơi lớn nhất gặp chuyện xấu, bạn còn lại gì?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2248,
+    "title": "Không hiểu thì đừng bỏ tiền vào",
+    "source": "Peter Lynch · Biết mình đang sở hữu gì",
+    "explanation": "Lynch khuyên nhà đầu tư nên giải thích được vì sao mình giữ một khoản. Mua vì nghe đồn hoặc sợ bỏ lỡ thường là đánh cược chứ không phải đầu tư.",
+    "apply": "Viết vài câu: khoản này kiếm tiền bằng cách nào, rủi ro chính là gì, và điều kiện nào bạn sẽ rút.",
+    "reflect": "Bạn giải thích được cho người thân hiểu khoản đầu tư của mình không?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2249,
+    "title": "Chừa biên an toàn vì dự tính luôn có thể sai",
+    "source": "Benjamin Graham · The Intelligent Investor",
+    "explanation": "Graham nhấn mạnh biên an toàn: vì mọi dự tính đều có thể sai, nên cần khoảng đệm. Trong tài chính cá nhân, đó là quỹ dự phòng và việc không vay sát trần khả năng trả.",
+    "apply": "Khi lập kế hoạch lớn, giả sử thu nhập giảm hoặc chi phí tăng một phần đáng kể và kiểm tra xem còn trụ được không.",
+    "reflect": "Kế hoạch của bạn chịu được sai số bao nhiêu phần trăm?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
+  },
+  {
+    "id": 2250,
+    "title": "Lời hứa lãi cao không rủi ro là cờ đỏ",
+    "source": "Nhận diện lừa đảo đầu tư · Nguyên tắc cơ bản",
+    "explanation": "Lợi nhuận cao luôn đi kèm rủi ro cao. Cam kết lãi lớn chắc chắn, giục nộp tiền gấp, hoặc yêu cầu rủ thêm người là những dấu hiệu rất đáng ngờ.",
+    "apply": "Không chuyển tiền khi bị tạo áp lực thời gian. Kiểm tra giấy phép và hỏi ý kiến người không liên quan lợi ích.",
+    "reflect": "Ai được lợi khi bạn rủ thêm người vào cuộc?",
+    "category": "Tiền bạc",
+    "angle": "Ý tưởng cốt lõi"
   }
 ]
