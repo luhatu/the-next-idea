@@ -100,6 +100,12 @@ textarea{min-height:110px;resize:vertical}
 .sync{margin-top:18px;border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--muted)}
 .sync summary{cursor:pointer;color:var(--text)}
 .sync .input{font-size:16px}
+/* Chữ nội dung thẻ +2pt; mọi nút EXPLORE, SAVE, NEXT, ♥ cao bằng nhau (giảm 10%) */
+:root{--btn-h:33px}
+.card .idea-body{font-size:calc(14px + 2pt)}
+.card .source{font-size:calc(12px + 2pt)}
+.btn,.btn.small,.next,.iconbtn{height:var(--btn-h);min-height:var(--btn-h);padding-top:0;padding-bottom:0;line-height:1;display:inline-flex;align-items:center;justify-content:center;gap:4px;position:relative}
+@media(max-width:759px){.btn::after,.next::after,.iconbtn::after{content:"";position:absolute;inset:-6px 0}}
 </style></head><body>
 <header><div class="brand">THE NEXT IDEAS<small>THAT MAY CHANGE YOUR PERSPECTIVE</small></div><div class="tools"><div class="nextrow"><button class="next" id="nextBtn">NEXT&nbsp; →</button><div class="nextmeta"><div class="hint">3 ý tưởng để khám phá </div><div class="footer" id="libraryCount" style="padding:0"></div></div></div><button class="iconbtn" id="savedBtn" aria-label="Ý tưởng đã lưu"><span id="heart">♡</span> <span id="savedCount">0</span></button></div></header>
 <main class="wrap"><section class="intro"><h1>Hãy thay đổi cách nhìn cuộc sống!</h1></section><div id="cards" class="cards"><div class="empty">Đang tải ý tưởng…</div></div></main>
