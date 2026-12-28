@@ -128,7 +128,9 @@
     "apply": "Tối nay, đặt một khung giờ đầu ngày mai cho một việc quan trọng và coi đó như một cuộc hẹn không dời.",
     "reflect": "Việc quan trọng nào của bạn cứ bị hoãn sang \"khi nào rảnh\"?",
     "category": "Tập trung & Làm việc",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310852
   },
   {
     "id": 14,
@@ -839,7 +841,9 @@
     "apply": "Giảng một khái niệm cho người chưa biết trong vài câu, không dùng từ khó. Chỗ nào bí thì mở sách đọc lại rồi giảng lần nữa.",
     "reflect": "Bạn ngập ngừng ở chỗ nào?",
     "category": "Học tập & Nghề nghiệp",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310850
   },
   {
     "id": 89,
@@ -1039,7 +1043,9 @@
     "apply": "Chia việc thành \"bắt buộc\" và \"thêm thì tốt\", chỉ làm phần đầu, hẹn ngày xem lại phần sau.",
     "reflect": "Việc này thu lại còn gì mà vẫn có ý nghĩa?",
     "category": "Cảm xúc, Sức khỏe & Phục hồi",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310857
   },
   {
     "id": 112,
@@ -1492,7 +1498,9 @@
     "apply": "Thêm vào tuần này một việc bạn thật sự thích, đặt giờ như một cuộc hẹn.",
     "reflect": "Hôm nay có gì đáng tận hưởng ngay?",
     "category": "Ý nghĩa & Cách sống",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310859
   },
   {
     "id": 158,
@@ -1971,7 +1979,9 @@
     "apply": "Hỏi: \"Còn cách thứ ba nào?\" và \"Nếu cả hai lựa chọn này biến mất, mình làm gì?\". Viết ít nhất hai phương án mới.",
     "reflect": "Bạn đang tự nhốt mình trong lựa chọn \"hoặc… hoặc…\" nào?",
     "category": "Tư duy & Quyết định",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310853
   },
   {
     "id": 2013,
@@ -2201,7 +2211,9 @@
     "apply": "Mỗi tuần sửa một điều gây phiền trong cách làm, ghi trước và sau.",
     "reflect": "Một điều nhỏ nào tốt hơn được ngay tuần này?",
     "category": "Sáng tạo & Giải quyết vấn đề",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310849
   },
   {
     "id": 2036,
@@ -2581,7 +2593,9 @@
     "apply": "Với thói quen muốn bỏ, viết \"Khi muốn…, mình sẽ… thay vào\".",
     "reflect": "Bạn đang cấm mình điều gì mà chưa cho một lựa chọn khác?",
     "category": "Thói quen & Hành động",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310856
   },
   {
     "id": 2074,
@@ -2731,7 +2745,9 @@
     "apply": "Ghi ba nguồn bào mòn trong công việc, bàn với người có thể giúp chỉnh một nguồn.",
     "reflect": "Dấu hiệu nào trong ba điều trên đang có ở bạn?",
     "category": "Cảm xúc, Sức khỏe & Phục hồi",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310855
   },
   {
     "id": 2089,
@@ -3111,7 +3127,9 @@
     "apply": "Nhắn một người nhiều kinh nghiệm một câu hỏi rõ, xin 20 phút, rồi báo lại bạn đã làm gì.",
     "reflect": "Bạn muốn hỏi ai điều gì?",
     "category": "Học tập & Nghề nghiệp",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310854
   },
   {
     "id": 2150,
@@ -3371,7 +3389,9 @@
     "apply": "Chia \"tập thể dục\" thành: thay đồ, ra cửa, đi 5 phút; chỉ lo bước đầu.",
     "reflect": "Bước nào trong chuỗi khiến bạn hay khựng?",
     "category": "Thói quen & Hành động",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310848
   },
   {
     "id": 2191,
@@ -3421,7 +3441,9 @@
     "apply": "Cuối ngày, đánh dấu giờ nào bạn thật sự chọn, giờ nào bị lấy đi.",
     "reflect": "Bạn đang cho không thời gian của mình cho điều gì?",
     "category": "Ý nghĩa & Cách sống",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310859
   },
   {
     "id": 2200,
@@ -3501,7 +3523,9 @@
     "apply": "Chọn một sự kiện không thể đổi, viết nó đã mở ra cho bạn kỹ năng, mối quan hệ hoặc hiểu biết gì (dù nhỏ).",
     "reflect": "Bạn còn đang cãi với quá khứ ở chỗ nào?",
     "category": "Ý nghĩa & Cách sống",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310858
   },
   {
     "id": 2209,
@@ -3661,7 +3685,9 @@
     "apply": "Trước cuộc bàn bạc quan trọng, viết rõ phương án của bạn nếu không thành và cải thiện nó nếu được.",
     "reflect": "Nếu họ từ chối, bạn còn đường nào đáng đi?",
     "category": "Quan hệ & Giao tiếp",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434310851
   },
   {
     "id": 2225,
