@@ -27,7 +27,9 @@
     "apply": "Thu nhỏ việc đang ngại: thay \"đọc 30 trang\" bằng 2 trang, thay \"chạy 5 km\" bằng đi bộ 5 phút. Giữ mức đó một tuần trước khi tăng.",
     "reflect": "Việc bạn đang hoãn có thể thu nhỏ thành bước nào làm xong trong vài phút?",
     "category": "Thói quen & Hành động",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492406
   },
   {
     "id": 3,
@@ -88,7 +90,9 @@
     "apply": "Chọn việc đang né và làm đúng hai phút đầu: mở tài liệu viết một câu, xỏ giày tập, dọn mặt bàn. Muốn dừng thì dừng, muốn tiếp thì tiếp.",
     "reflect": "Việc nào bạn ngại chỉ vì đang nghĩ đến toàn bộ khối lượng?",
     "category": "Thói quen & Hành động",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492403
   },
   {
     "id": 9,
@@ -140,7 +144,9 @@
     "apply": "Chọn một bước, cuộc họp, ứng dụng hay thủ tục ít giá trị, tạm bỏ một tuần rồi xem có ai thiếu nó không.",
     "reflect": "Nếu bỏ nó đi, điều gì thật sự xấu đi?",
     "category": "Tư duy & Quyết định",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492404
   },
   {
     "id": 15,
@@ -570,7 +576,9 @@
     "apply": "Sau mỗi lần thử, đổi đúng một yếu tố (giờ, cách học, người hỗ trợ), ghi lại kết quả để biết cái gì có tác dụng.",
     "reflect": "Trong mục tiêu của bạn, điều gì nên giữ và điều gì nên đổi?",
     "category": "Cảm xúc, Sức khỏe & Phục hồi",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492407
   },
   {
     "id": 61,
@@ -2111,7 +2119,9 @@
     "apply": "Viết lại một vấn đề thành ba câu \"Làm cách nào để…\" rộng hẹp khác nhau rồi chọn câu gợi nhiều ý nhất.",
     "reflect": "Lời than nào của bạn đang chờ được đổi thành câu hỏi?",
     "category": "Sáng tạo & Giải quyết vấn đề",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492405
   },
   {
     "id": 2026,
@@ -2273,7 +2283,9 @@
     "apply": "Khi dọn email, việc nào dưới hai phút thì xong ngay, việc dài hơn thì xếp lịch.",
     "reflect": "Việc nhỏ nào bạn đã nhìn đi nhìn lại nhiều lần?",
     "category": "Tập trung & Làm việc",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492406
   },
   {
     "id": 2042,
@@ -2493,7 +2505,9 @@
     "apply": "Chọn một niềm vui và một việc hay né, đặt luật chỉ ghép đôi với nhau.",
     "reflect": "Niềm vui nào có thể làm bạn đồng hành cho việc ngại?",
     "category": "Thói quen & Hành động",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492402
   },
   {
     "id": 2064,
@@ -2503,7 +2517,9 @@
     "apply": "Chọn mốc gần nhất, ghi một việc sẽ bắt đầu từ ngày đó và chuẩn bị trước.",
     "reflect": "Mốc \"làm lại\" gần nhất của bạn là ngày nào?",
     "category": "Thói quen & Hành động",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492408
   },
   {
     "id": 2065,
@@ -2645,7 +2661,9 @@
     "apply": "Viết nỗi lo, tách phần đang xảy ra và phần mới là tưởng tượng; chỉ xử lý phần đầu hôm nay.",
     "reflect": "Điều bạn sợ nhất tuần trước có xảy ra không?",
     "category": "Cảm xúc, Sức khỏe & Phục hồi",
-    "angle": "Ý tưởng cốt lõi"
+    "angle": "Ý tưởng cốt lõi",
+    "saved": true,
+    "savedAt": 1798434492406
   },
   {
     "id": 2079,
